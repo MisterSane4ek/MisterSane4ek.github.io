@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111110">
+  <meta name="description" content="MisterSane4ek — Windows customization, Roblox Studio, programming and games.">
+  <title>MisterSane4ek — Personal site</title>
+  <link rel="icon" href="assets/avatar.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-light" aria-hidden="true"></div>
+  <header class="top wrap">
+    <a class="brand" href="#home"><img src="assets/avatar.png" alt="" width="36" height="36">MisterSane4ek</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects" data-en="Projects" data-ru="Проекты">Projects</a>
+      <a href="#about" data-en="About" data-ru="Обо мне">About</a>
+      <a href="https://github.com/MisterSane4ek">GitHub ↗</a>
+    </nav>
+    <button id="language" type="button" aria-label="Switch language">RU</button>
+  </header>
+  <main id="home" class="wrap">
+    <section class="intro">
+      <h1 data-en="Windows, code & games." data-ru="Windows, код и игры.">Windows, code &amp; games.</h1>
+      <p data-en="I modify Windows with Windhawk, work on Roblox Studio tools, and spend my free time playing games." data-ru="Модифицирую Windows с помощью Windhawk, работаю над инструментами для Roblox Studio, а в свободное время играю.">I modify Windows with Windhawk, work on Roblox Studio tools, and spend my free time playing games.</p>
+    <div class="hero-demo"><div class="demo-label"><span data-en="Personal / Beta 5" data-ru="Personal / Beta 5">Personal / Beta 5</span><span data-en="Interactive preview · simulated" data-ru="Интерактивное превью · имитация">Interactive preview · simulated</span></div><div class="demo-island"><span class="demo-dot"></span><span id="demo-content">Dynamic Island</span><button id="demo-toggle" type="button" aria-expanded="false" aria-controls="demo-panel">+</button><div id="demo-panel" hidden><button type="button" data-demo="clock">Clock</button><button type="button" data-demo="system">System</button><button type="button" data-demo="gaming">Gaming</button></div></div></div>
+    </section>
+    <section id="projects" class="featured">
+      <div class="project-heading">
+        <div><p class="status"><span class="dot"></span><span data-en="Open source · Windows 11" data-ru="Открытый код · Windows 11">Open source · Windows 11</span></p><h2>Dynamic Island Personal</h2></div>
+        <a id="island-version" class="version" href="https://github.com/MisterSane4ek/Dynamic-Island-Personal/releases" data-en="Browse releases ↗" data-ru="Все релизы ↗">Browse releases ↗</a>
+      </div>
+      <div class="showcase" id="showcase">
+        <div class="gallery-controls" role="group" aria-label="Interface modes">
+          <button type="button" data-view="media" aria-pressed="true" data-en="Media" data-ru="Медиа">Media</button>
+          <button type="button" data-view="monitor" aria-pressed="false" data-en="System" data-ru="Система">System</button>
+          <button type="button" data-view="weather" aria-pressed="false" data-en="Weather" data-ru="Погода">Weather</button>
+          <button type="button" data-view="calendar" aria-pressed="false" data-en="Calendar" data-ru="Календарь">Calendar</button>
+          <button type="button" data-view="overlay" aria-pressed="false" data-en="Gaming" data-ru="Игры">Gaming</button>
+        </div>
+        <div class="stage live-stage" tabindex="0" aria-label="Interactive interface demo">
+          <div class="live-shell" id="live-shell">
+            <div class="live-top"><span class="demo-dot"></span><span id="live-title">Media</span><span id="live-clock">--:--</span></div>
+            <div id="live-content"></div>
+            <div class="island-pages" aria-label="Island pages"><button type="button" aria-label="Media" aria-current="false"></button><button type="button" aria-label="System" aria-current="false"></button><button type="button" aria-label="Weather" aria-current="false"></button><button type="button" aria-label="Calendar" aria-current="false"></button><button type="button" aria-label="Gaming" aria-current="false"></button></div>
+          </div>
+        </div>
+        <div class="gallery-footer"><p id="preview-caption" aria-live="polite">Interactive demo · sample data</p><div class="gallery-nav"><button id="prev" type="button" aria-label="Previous mode">←</button><span id="preview-index">1 / 5</span><button id="next" type="button" aria-label="Next mode">→</button></div></div>
+      </div>
+      <div class="project-details">
+        <div><p class="description" data-en="My fork of Himanshu’s Dynamic Island for Windows. I added persistent navigation, custom gaming controls, clipboard history, weather location settings and interaction fixes." data-ru="Мой форк Dynamic Island for Windows от Himanshu. Добавил запоминание вкладок, игровые настройки, историю буфера, выбор города для погоды и исправления управления.">My fork of Himanshu’s Dynamic Island for Windows. I added persistent navigation, custom gaming controls, clipboard history, weather location settings and interaction fixes.</p><a class="credit" href="https://github.com/devcode90/dynamic-island-for-windows" data-en="Original project & contributors ↗" data-ru="Оригинальный проект и участники ↗">Original project &amp; contributors ↗</a></div>
+        <div class="project-links"><a id="download" class="primary" href="https://github.com/MisterSane4ek/Dynamic-Island-Personal/releases" data-en="Download ↗" data-ru="Скачать ↗">Download ↗</a><a href="https://github.com/MisterSane4ek/Dynamic-Island-Personal" data-en="Source code ↗" data-ru="Исходный код ↗">Source code ↗</a><a href="https://github.com/MisterSane4ek/Dynamic-Island-Personal/issues" data-en="Report an issue ↗" data-ru="Сообщить об ошибке ↗">Report an issue ↗</a></div>
+      </div>
+    </section>
+    <section class="other reveal" aria-labelledby="other-heading">
+      <h2 id="other-heading" data-en="In the works" data-ru="В работе">In the works</h2>
+      <article class="work-row roblox"><div><h3>Roblox Studio Plugin</h3><p data-en="Development tools for Roblox Studio. Not published yet." data-ru="Инструменты для Roblox Studio. Пока не опубликованы.">Development tools for Roblox Studio. Not published yet.</p></div><span class="work-tech">Luau</span><span class="work-status" data-en="In development" data-ru="В разработке">In development</span></article>
+      <article class="work-row desktop"><div><h3>Desktop Experience</h3><p data-en="An idea for combining macOS-inspired Windhawk modifications into one Windows setup." data-ru="Идея объединить модификации Windhawk в стиле macOS в единую конфигурацию Windows.">An idea for combining macOS-inspired Windhawk modifications into one Windows setup.</p></div><span class="work-tech">Windhawk</span><span class="work-status" data-en="Concept" data-ru="Идея">Concept</span></article>
+    </section>
+    <section id="about" class="about reveal">
+      <h2 data-en="A little about me" data-ru="Немного обо мне">A little about me</h2>
+      <div><p data-en="Programming and gaming are my main interests. I like experimenting with desktop interfaces, changing how Windows works, and building tools for the things I already do." data-ru="Мои основные увлечения — программирование и игры. Люблю экспериментировать с интерфейсами, менять привычное поведение Windows и делать инструменты для своих задач.">Programming and gaming are my main interests. I like experimenting with desktop interfaces, changing how Windows works, and building tools for the things I already do.</p><p class="stack">C++ / Luau / HTML / CSS / JavaScript</p></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year">2026</span> MisterSane4ek</span><a href="https://github.com/MisterSane4ek">GitHub ↗</a><a href="#home" data-en="Back to top ↑" data-ru="Наверх ↑">Back to top ↑</a></footer>
+</body>
+</html>
