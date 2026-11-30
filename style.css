@@ -127,3 +127,20 @@ footer a:first-of-type { margin-left: auto; }
 .calendar-layout { display:grid; grid-template-columns:112px 1fr; gap:19px; align-items:stretch; }.date-tile { display:grid; justify-items:center; align-content:center; background:#252528; border-radius:14px; padding:10px 5px; }.date-tile strong { color:#e8a065; font-size:13px; }.date-tile b { font-size:67px; letter-spacing:-4px; margin:4px 0 11px; }.calendar-head { display:flex; justify-content:flex-end; gap:6px; margin-bottom:4px; }.calendar-head button { width:25px!important; height:25px!important; }.calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); text-align:center; gap:3px; }.calendar-grid span { display:grid; place-items:center; min-height:25px; font-weight:600; font-size:15px; }.calendar-grid .today { background:#e8a065; color:#101012; border-radius:50%; }.calendar-grid small { border-bottom:1px solid #303034; padding-bottom:5px; }
 .live-shell[data-mode=overlay] { width:min(100%,670px); border-radius:24px; padding:7px; }.live-shell[data-mode=overlay] .island-pages { display:none; }.gaming-strip { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:5px; }.gaming-strip .metric { padding:8px; min-height:66px; gap:5px; }.gaming-strip .metric strong { font-size:17px; }.gaming-strip .metric:first-child .meter { visibility:hidden; }
 @media(max-width:560px) { .live-stage { height:auto; min-height:290px; padding:9px; }.live-shell { border-radius:32px; padding:16px 21px 16px 14px; }.island-pages { right:6px; }.island-pages button { width:5px;height:5px; }.album-art { flex-basis:60px;height:60px; }.album-art i { width:38px;height:38px; }.media-row { gap:8px; }.media-row strong { font-size:15px; }.wave { gap:2px; }.metric { padding:5px; gap:4px; }.metric strong,.gaming-strip .metric strong { font-size:13px; }.metric-icon { font-size:13px; }#live-content small { font-size:10px; }.weather-temp strong { font-size:37px; }.weather-temp svg { width:40px; }.weather-layout { gap:8px; }.weather-stats>div { padding:6px; gap:5px; }.calendar-layout { grid-template-columns:76px 1fr; gap:7px; }.date-tile b { font-size:48px; }.calendar-grid span { font-size:12px; min-height:20px; }.gaming-strip .metric { flex-direction:column; align-items:stretch; padding:5px; gap:2px; }.gaming-strip .metric-icon { display:none; }.gaming-strip { gap:3px; } }
+
+/* V6 — published ForgeTools project */
+.forge { border-top: 1px solid var(--line); padding: 32px 0 46px; }
+.forge-card { display: grid; grid-template-columns: 1.25fr 1fr; border: 1px solid var(--line); border-radius: 12px; background: #191918; overflow: hidden; }
+.forge-main { display: grid; gap: 18px; padding: 30px; align-content: start; }
+.forge-label, .module-index, .forge-license { font: 12px/1.5 ui-monospace, monospace; color: var(--muted); }
+.forge-label, .module-index { color: var(--accent); }
+.forge-lead { font-size: clamp(24px, 3vw, 36px); letter-spacing: -.035em; line-height: 1.15; font-weight: 620; }
+.forge-main .description { color: var(--muted); }
+.forge-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; font-size: 14px; }
+.forge-modules { padding: 20px 26px; border-left: 1px solid var(--line); background: #151514; }
+.forge-modules > div { display: flex; align-items: baseline; gap: 18px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.forge-modules h3 { font-size: 17px; }
+.forge-modules p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.forge-modules .forge-license { margin-top: 16px; }
+@media (max-width: 700px) { .forge-card { grid-template-columns: 1fr; } .forge-modules { border-left: 0; border-top: 1px solid var(--line); } }
+@media (max-width: 560px) { .forge-main { padding: 22px 18px; } .forge-modules { padding: 12px 18px; } .forge-links { align-items: flex-start; flex-direction: column; } }
