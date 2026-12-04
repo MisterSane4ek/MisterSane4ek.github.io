@@ -1,4 +1,4 @@
-# MisterSane4ek — Portfolio V6.1
+# MisterSane4ek — Portfolio V6.2
 
 Personal portfolio built with HTML, CSS and JavaScript.
 
@@ -11,17 +11,17 @@ Alternatively, download the repository and open `index.html` in your browser. No
 - Responsive design.
 - English and Russian language support.
 - Interactive Dynamic Island Personal previews.
-- ForgeTools and FivePercent project showcases.
+- ForgeTools, HostVector and FivePercent project showcases.
 - GitHub Releases integration.
 - Locally stored language preferences.
 - No external libraries required.
 
-## What's new in V6.1
+## What's new in V6.2
 
-- Added the FivePercent scientific calculator and benchmark showcase.
-- Added the v0.1.0 release and source-code links.
-- Added the 20-language / 5%-each project facts.
-- Preserved the existing Dynamic Island and ForgeTools sections and interactive demos.
+- Added the HostVector self-hosted Linux server monitoring showcase.
+- Added links to the public desktop beta.2 release, source code and installation guide.
+- Documented the Python monitoring core, SSH agents, Windows client and web dashboard.
+- Preserved the existing Dynamic Island, ForgeTools and FivePercent sections and interactive demos.
 
 ## Projects
 
@@ -39,6 +39,16 @@ A Roblox Studio development toolkit distributed under the FTL-1.0 source-availab
 
 - [Official website](https://ft.mivvinet.xyz/)
 - [GitHub repository](https://github.com/MisterSane4ek/ForgeTools)
+
+### HostVector
+
+Self-hosted, read-only Linux server monitoring with a Python core and SSH-based remote agents, a native C# / Avalonia Windows desktop client and a responsive web dashboard.
+
+- [GitHub repository](https://github.com/MisterSane4ek/HostVector)
+- [Desktop beta.2 release](https://github.com/MisterSane4ek/HostVector/releases/tag/v1.0.0-beta.2)
+- [Installation guide](https://github.com/MisterSane4ek/HostVector/blob/main/INSTALL.md)
+
+The desktop client is at v1.0.0-beta.2; the server core is at v1.0.0-beta.1. The dashboard is intended to be accessed locally through an SSH tunnel.
 
 ### FivePercent
 
